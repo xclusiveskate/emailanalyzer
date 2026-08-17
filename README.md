@@ -99,6 +99,8 @@ Enter your email address: afolabi
 
 
 
+
+
 ##Limitations
 
 -This project performs basic email validation for learning purposes.
